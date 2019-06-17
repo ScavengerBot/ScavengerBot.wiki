@@ -1,6 +1,6 @@
 [Home](https://github.com/ScavengerBot/ScavengerBot/wiki/)
 <br>
-PUT 
+[Getting Started](https://github.com/ScavengerBot/ScavengerBot/wiki/Getting-Started)
 <br>
 THINGS 
 <br>
