@@ -4,6 +4,6 @@
 <br>
 LEVERAGE TRADING 101
 <br>
-DOWN
+Common Questions
 <br> 
-HERE
+OTHER
