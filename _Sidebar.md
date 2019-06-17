@@ -2,7 +2,7 @@
 <br>
 **[Getting Started](https://github.com/ScavengerBot/ScavengerBot/wiki/Getting-Started)**
 <br>
-THINGS 
+LEVERAGE TRADING 101
 <br>
 DOWN
 <br> 
