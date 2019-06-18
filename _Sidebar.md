@@ -1,9 +1,16 @@
 **[Home](https://github.com/ScavengerBot/ScavengerBot/wiki/)**
 <br>
-**[Getting Started](https://github.com/ScavengerBot/ScavengerBot/wiki/Getting-Started)**
+### Getting Started
+Account Creation
 <br>
-LEVERAGE TRADING 101
+API Key Creation
 <br>
+
+<br>
+
 Common Questions
 <br> 
-OTHER
+### Other Guides
+<br>
+LEVERAGE TRADING 101
+
