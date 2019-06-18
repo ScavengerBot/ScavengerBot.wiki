@@ -6,7 +6,7 @@
 [Unable to Retrieve Position](https://github.com/ScavengerBot/ScavengerBot/wiki/Status:-Unable-to-Retrieve-Position)
  
 ## Common Questions
-[Bitmex 101](https://www.gnomegarden.io/bitmex-setup/)
+[How do you use Bitmex?](https://www.gnomegarden.io/bitmex-setup/)
 <br>
 [What Strategies does the Bot use?](https://github.com/ScavengerBot/ScavengerBot/wiki/Strategies)
 <br>
