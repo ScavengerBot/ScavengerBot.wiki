@@ -1,4 +1,3 @@
-**[Home](https://github.com/ScavengerBot/ScavengerBot/wiki/)**
 ### Getting Started
 Account Creation
 <br>
