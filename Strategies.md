@@ -1,11 +1,9 @@
 # What strategies does the bot currently use?
 
-### Scrapper Strategy:
-<br>
+## Scrapper Strategy:
 This is our original take at a market making style strategy. This style is designed to be uses along with Human TA. 
 There are some special features in this strategy that has helped it be successful over the past year.
 
-<br>
 <br>
 
 **Entry Protection**
@@ -20,12 +18,22 @@ https://youtu.be/vWe0giV_Fpg
 <br>
 
 **Smart Channel**
+<br>
+This is a real time channel watching the range of your position to allow protection against a large position building up over time when the volume is low and the price action is in a tight range.
+<br>
 
-SMART CHANNEL INFO HERE
+**_You can learn more from our video here:_**
+<br>
+https://youtu.be/3Ch7ONyUNeU
+
 <br>
 
 **Micro DCA**
-
+<br>
 This is a method of slowly Dollar Cost Averaging your position based of the risk size you select, by doing this we continuously keep 
 
+<br>
+
+## Additional Strategies
+Coming Soon ™
 
