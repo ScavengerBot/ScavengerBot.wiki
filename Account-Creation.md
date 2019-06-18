@@ -1,2 +1,1 @@
-### Register on our website
-[![Account Creation](https://i.ibb.co/mhnyJvG/Login.png)](https://www.scavengerbot.io/register.php)
+[![Account Creation](https://i.ibb.co/H2SDWxD/create-account-01.jpg)](https://www.scavengerbot.io/register.php)
