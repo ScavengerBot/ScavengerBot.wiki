@@ -16,7 +16,7 @@
 <br>
 [How does the bot know how much to buy?](https://github.com/ScavengerBot/ScavengerBot/wiki/Is-my-bot-working%3F)
 <br>
-[Are there any New Strategy's Coming?](https://github.com/ScavengerBot/ScavengerBot/wiki/Is-my-bot-working%3F)
+[Will There be More Strategy's?](https://github.com/ScavengerBot/ScavengerBot/wiki/Is-my-bot-working%3F)
 <br>
 
 ## Support
