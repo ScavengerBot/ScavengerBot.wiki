@@ -15,6 +15,9 @@ Is my bot working?
 
 ## Support
 [Get Support on Discord](https://discord.gg/6Ys7gEr)
+<br>
+[Request a Feature](https://github.com/ScavengerBot/ScavengerBot/issues)
+
 
 
 
