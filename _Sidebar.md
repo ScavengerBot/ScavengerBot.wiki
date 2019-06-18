@@ -10,7 +10,7 @@ What is Leverage Trading?
 <br>
 What Strategies does the Bot use?
 <br>
-Paying your Invoice
+How do I pay my Invoice?
 <br>
 Is my bot working?
 <br>
