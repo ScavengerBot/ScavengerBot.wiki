@@ -1,1 +1,1 @@
-ENTRY PROTECTION
+This is common question be sure to take a quick read through 
