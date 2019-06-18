@@ -1,13 +1,15 @@
 ### Getting Started
 [Account Creation](https://github.com/ScavengerBot/ScavengerBot/wiki/Account-Creation)
-
-
-Common Questions
+<br>
+API Key Creation
 <br> 
-### Other Guides
+### Common Questions
+<br> 
+What is Leverage Trading?
 <br>
-API KEYS CREATION
+Scrapper Strategy
 <br>
-LEVERAGE TRADING 101
+
+### Support
 
 
