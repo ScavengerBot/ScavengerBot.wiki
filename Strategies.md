@@ -8,6 +8,17 @@ There are some special features in this strategy that has helped it be successfu
 <br>
 <br>
 
-**Stoch RSI Protection**
+**Entry Protection**
+<br>
+Scavenger Bot uses Stoch RSI on the 1 Hour Time frame as our basic protection to keep the bot from entering positions when the market is clearly showing a push in the opposite direction. 
+<br>
+
+**_You can learn more from our video here:_**
+<br>
+https://youtu.be/vWe0giV_Fpg
+<br>
+
+**Micro DCA**
+
 
 
