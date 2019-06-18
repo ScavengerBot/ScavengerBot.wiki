@@ -12,7 +12,7 @@
 <br>
 [How do I pay my Invoice?](https://github.com/ScavengerBot/ScavengerBot/wiki/How-do-I-pay-my-Invoice)
 <br>
-Is my bot working?
+[Is my bot working?](https://github.com/ScavengerBot/ScavengerBot/wiki/Is-my-bot-working%3F)
 <br>
 
 ## Support
