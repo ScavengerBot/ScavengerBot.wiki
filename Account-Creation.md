@@ -1,2 +1,1 @@
-
-[![Account Creation](https://ibb.co/TPQ0cKk)](https://www.scavengerbot.io/)
+![Account Creation](https://ibb.co/TPQ0cKk)
