@@ -1,7 +1,5 @@
 ### Getting Started
-Account Creation
-<br>
-API Key Creation
+[Account Creation](https://github.com/ScavengerBot/ScavengerBot/wiki/Account-Creation)
 <br>
 
 <br>
