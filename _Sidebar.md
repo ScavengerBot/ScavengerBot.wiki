@@ -6,7 +6,7 @@
 [Unable to Retrieve Position](https://github.com/ScavengerBot/ScavengerBot/wiki/Status:-Unable-to-Retrieve-Position)
  
 ## Common Questions
-[What is Leverage Trading?](https://www.gnomegarden.io/bitmex-setup/)
+[Bitmex 101](https://www.gnomegarden.io/bitmex-setup/)
 <br>
 What Strategies does the Bot use?
 <br>
