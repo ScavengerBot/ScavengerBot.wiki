@@ -10,7 +10,7 @@
 <br>
 [What Strategies does the Bot use?](https://github.com/ScavengerBot/ScavengerBot/wiki/Strategies)
 <br>
-How do I pay my Invoice?
+[How do I pay my Invoice?](https://github.com/ScavengerBot/ScavengerBot/wiki/How-do-I-pay-my-Invoice)
 <br>
 Is my bot working?
 <br>
