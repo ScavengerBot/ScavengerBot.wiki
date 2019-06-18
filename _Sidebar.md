@@ -4,12 +4,12 @@
 API Key Creation
 <br> 
 ## Common Questions
-<br> 
 What is Leverage Trading?
 <br>
 Scrapper Strategy
 <br>
-
 ## Support
+[Get Support on Discord](https://discord.gg/6Ys7gEr)
+
 
 
