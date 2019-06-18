@@ -30,7 +30,7 @@ https://youtu.be/3Ch7ONyUNeU
 
 **Micro DCA**
 <br>
-This is a method of slowly Dollar Cost Averaging your position based of the risk size you select, by doing this we continuously keep 
+This is a method of slowly Dollar Cost Averaging your position based of the risk size you select, by doing this we continuously work on keeping the position in a price range of the daily swings so you can take profits quickly when there is an opportunity.
 
 <br>
 
