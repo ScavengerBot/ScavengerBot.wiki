@@ -1,7 +1,7 @@
 ## Getting Started
 [Account Creation](https://github.com/ScavengerBot/ScavengerBot/wiki/Account-Creation)
 <br>
-API Key Creation
+[BitMex API Creation](https://docs.google.com/document/d/11KPj557LRdJLOAjPFsfzOWpTQAO4qfLciONYvEyenYg/edit)
 <br> 
 ## Common Questions
 What is Leverage Trading?
