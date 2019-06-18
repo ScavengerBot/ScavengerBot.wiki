@@ -1,1 +1,0 @@
-[![IMAGE ALT TEXT HERE](https://i.imgur.com/jmYu56C.png)](https://www.scavengerbot.io/)
