@@ -8,7 +8,7 @@
 ## Common Questions
 What is Leverage Trading?
 <br>
-Scrapper Strategy
+What Strategies does the Bot use?
 <br>
 Paying your Invoice
 <br>
