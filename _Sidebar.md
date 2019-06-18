@@ -8,7 +8,7 @@
 ## Common Questions
 [Bitmex 101](https://www.gnomegarden.io/bitmex-setup/)
 <br>
-What Strategies does the Bot use?
+[What Strategies does the Bot use?](https://github.com/ScavengerBot/ScavengerBot/wiki/Strategies)
 <br>
 How do I pay my Invoice?
 <br>
