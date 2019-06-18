@@ -14,8 +14,7 @@
 <br>
 [Is my bot working?](https://github.com/ScavengerBot/ScavengerBot/wiki/Is-my-bot-working%3F)
 <br>
-[Will There be More Strategy's?](https://github.com/ScavengerBot/ScavengerBot/wiki/Is-my-bot-working%3F)
-<br>
+
 
 ## Support
 [Get Support on Discord](https://discord.gg/6Ys7gEr)
