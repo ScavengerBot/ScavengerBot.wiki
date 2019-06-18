@@ -4,7 +4,7 @@ _The easiest fix for this is as follows:_
 
 Make a minimum (17) contract market buy on your long bot and short on your short bot with cross leverage. Wait for the order to fill which means you will have a position. If you’re unsure how to do this, watch these video guides: 
 <br>
-a. Placing a long/buy order: https://streamable.com/4mcr8 
+[![IMAGE ALT TEXT HERE](https://i.ibb.co/Dbg7cs1/long-01.jpg)](https://streamable.com/4mcr8)
 <br>
 b. Placing a short/sell order: https://streamable.com/dv8s4 
 <br>
