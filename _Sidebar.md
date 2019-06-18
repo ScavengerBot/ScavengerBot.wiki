@@ -8,6 +8,7 @@ What is Leverage Trading?
 <br>
 Scrapper Strategy
 <br>
+Invoicing
 ## Support
 [Get Support on Discord](https://discord.gg/6Ys7gEr)
 
