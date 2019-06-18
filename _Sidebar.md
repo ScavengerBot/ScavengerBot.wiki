@@ -3,6 +3,7 @@
 <br>
 [BitMex API Creation](https://docs.google.com/document/d/11KPj557LRdJLOAjPFsfzOWpTQAO4qfLciONYvEyenYg/edit)
 <br>
+[](https://docs.google.com/document/d/11KPj557LRdJLOAjPFsfzOWpTQAO4qfLciONYvEyenYg/edit)
  
 ## Common Questions
 What is Leverage Trading?
