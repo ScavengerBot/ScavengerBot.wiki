@@ -3,7 +3,7 @@
 <br>
 [BitMex API Creation](https://docs.google.com/document/d/11KPj557LRdJLOAjPFsfzOWpTQAO4qfLciONYvEyenYg/edit)
 <br>
-[](https://docs.google.com/document/d/11KPj557LRdJLOAjPFsfzOWpTQAO4qfLciONYvEyenYg/edit)
+[Unable to Retrieve Position](https://github.com/ScavengerBot/ScavengerBot/wiki/Status:-Unable-to-Retrieve-Position)
  
 ## Common Questions
 What is Leverage Trading?
