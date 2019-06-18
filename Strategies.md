@@ -34,6 +34,17 @@ This is a method of slowly Dollar Cost Averaging your position based of the risk
 
 <br>
 
+
+_**Other Features**_
+<br>
+All of the orders placed in this strategy are limit & post-only, this allows us to be a Market Maker and receive fee's back from the exchange instead of paying them for providing liquidity to the books... Free Money!
+<br>
+
+
+
+<br>
+<br>
+
 ## Additional Strategies
 Coming Soon ™
 
