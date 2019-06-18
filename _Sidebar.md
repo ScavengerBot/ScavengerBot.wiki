@@ -9,6 +9,10 @@ What is Leverage Trading?
 Scrapper Strategy
 <br>
 Paying your Invoice
+<br>
+Is my bot working?
+<br>
+
 ## Support
 [Get Support on Discord](https://discord.gg/6Ys7gEr)
 
