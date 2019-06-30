@@ -4,5 +4,5 @@ This margin method is useful for users who are hedging existing positions and al
 
 Note that, by default all positions are initially set to “Cross Margin”
 
-_If you are new to leverage trading we highly suggest learning more about Bitmex here:_
+**_If you are new to leverage trading we highly suggest learning more about Bitmex here:_**
 [https://www.gnomegarden.io/bitmex-setup/](https://www.gnomegarden.io/bitmex-setup/)
