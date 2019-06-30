@@ -1,7 +1,7 @@
 ## Getting Started
 [Account Creation](https://github.com/ScavengerBot/ScavengerBot/wiki/Account-Creation)
 <br>
-[BitMex API Creation](https://docs.google.com/document/d/11KPj557LRdJLOAjPFsfzOWpTQAO4qfLciONYvEyenYg/edit)
+[BitMex API Creation](https://github.com/ScavengerBot/ScavengerBot/wiki/BitMex-API-Creation)
 <br>
 [Unable to Retrieve Position](https://github.com/ScavengerBot/ScavengerBot/wiki/Status:-Unable-to-Retrieve-Position)
  
