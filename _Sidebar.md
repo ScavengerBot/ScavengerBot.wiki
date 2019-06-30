@@ -18,6 +18,8 @@
 <br>
 [What is the Minimum Balance?](https://github.com/ScavengerBot/ScavengerBot/wiki/What-is-the-Minimum-Balance%3F)
 <br>
+[What is Cross Margin?](https://github.com/ScavengerBot/ScavengerBot/wiki/What-is-Cross-Margin%3F)
+<br>
 
 
 ## Support
