@@ -6,9 +6,12 @@ There are some special features in this strategy that has helped it be successfu
 **Entry Protection**
 <br>
 Scavenger Bot uses Stoch RSI on the 1 Hour Time frame as our basic protection to keep the bot from entering positions when the market is clearly showing a push in the opposite direction. The bot will wait until this value is in your specified range before entering a position.
+
 <br>
 The default setting for OverBought Stoch RSI is 70
+<br>
 The default setting for Oversold Stoch RSI is 30
+<br>
 
 <br>
 
@@ -23,9 +26,27 @@ https://youtu.be/vWe0giV_Fpg
 This is a real time channel watching the range of your position to allow protection against a large position building up over time when the volume is low and the price action is in a tight range.
 <br>
 
+_Channel Contract Limit:_ 
+<br>
+This is the amount of contracts at which the bot will start smart channel protection.
+
+<br>
+
+_Channel Boundary:_
+<br>
+This is the width of the channel that will be formed when your contract limit it reached, once your positions average entry is in this range it will only look add when the spread is larger than the set boundary. 
+<br>
+
+<br>
+
 **_You can learn more from our video here:_**
 <br>
+
 https://youtu.be/3Ch7ONyUNeU
+
+<br>
+
+**Market Change Protection**
 
 <br>
 
