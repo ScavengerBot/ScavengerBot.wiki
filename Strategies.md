@@ -9,7 +9,7 @@ There are some special features in this strategy that has helped it be successfu
 **Entry Protection**
 <br>
 Scavenger Bot uses Stoch RSI on the 1 Hour Time frame as our basic protection to keep the bot from entering positions when the market is clearly showing a push in the opposite direction. The bot will wait until this value is in your specified range before entering a position.
-
+<br>
 The default setting for OverBought Stoch RSI is 70
 The default setting for Oversold Stoch RSI is 30
 
