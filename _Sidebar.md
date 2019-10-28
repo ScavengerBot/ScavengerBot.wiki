@@ -6,7 +6,7 @@
 [Unable to Retrieve Position](https://github.com/ScavengerBot/ScavengerBot/wiki/Status:-Unable-to-Retrieve-Position)
 
 ## Strategies 
-[Account Creation](https://github.com/ScavengerBot/ScavengerBot/wiki/Market-Making)
+[Market Making](https://github.com/ScavengerBot/ScavengerBot/wiki/Market-Making)
 
 ## Common Questions
 [How do you use Bitmex?](https://www.gnomegarden.io/bitmex-setup/)
