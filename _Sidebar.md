@@ -4,7 +4,9 @@
 [BitMex API Creation](https://github.com/ScavengerBot/ScavengerBot/wiki/BitMex-API-Creation)
 <br>
 [Unable to Retrieve Position](https://github.com/ScavengerBot/ScavengerBot/wiki/Status:-Unable-to-Retrieve-Position)
- 
+
+## Strategies 
+
 ## Common Questions
 [How do you use Bitmex?](https://www.gnomegarden.io/bitmex-setup/)
 <br>
