@@ -21,4 +21,5 @@ Here is a sample invoice, once you click to pay the invoice it will redirect to 
 If you are interested in using Pre-Pay you can enter in how much you would like to load your account up with, this will be used to automatically pay upcoming invoices.
 
 <br>
+
 ![](https://i.imgur.com/wEKmGMX.png)
