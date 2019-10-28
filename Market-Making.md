@@ -47,7 +47,8 @@ https://youtu.be/3Ch7ONyUNeU
 <br>
 
 **Market Change Protection**
-
+<br>
+Enabling this will allow the bot to enter a protection mode that stops the bot from adding additional contracts to the open position based of the price change in percentage based off the last hourly close. If the percentage move is greater than the value set on the slide the bot will wait until price action has stabilized.
 <br>
 
 **Micro DCA**
