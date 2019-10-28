@@ -13,8 +13,6 @@
 <br>
 [How do I pay my Invoice?](https://github.com/ScavengerBot/ScavengerBot/wiki/How-do-I-pay-my-Invoice)
 <br>
-[Is my bot working?](https://github.com/ScavengerBot/ScavengerBot/wiki/Is-my-bot-working%3F)
-<br>
 [Can I deposit more funds to the bot?](https://github.com/ScavengerBot/ScavengerBot/wiki/Can-I-deposit-more-funds-to-the-bot%3F)
 <br>
 [What is the Minimum Balance?](https://github.com/ScavengerBot/ScavengerBot/wiki/What-is-the-Minimum-Balance%3F)
