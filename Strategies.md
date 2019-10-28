@@ -1,6 +1,6 @@
 # What strategies does the bot currently use?
 
-## Scrapper Strategy:
+## Market Maker Strategy:
 This is our original take at a market making style strategy. This style is designed to be uses along with Human TA. 
 There are some special features in this strategy that has helped it be successful over the past year.
 
@@ -8,7 +8,11 @@ There are some special features in this strategy that has helped it be successfu
 
 **Entry Protection**
 <br>
-Scavenger Bot uses Stoch RSI on the 1 Hour Time frame as our basic protection to keep the bot from entering positions when the market is clearly showing a push in the opposite direction. 
+Scavenger Bot uses Stoch RSI on the 1 Hour Time frame as our basic protection to keep the bot from entering positions when the market is clearly showing a push in the opposite direction. The bot will wait until this value is in your specified range before entering a position.
+
+The default setting for OverBought Stoch RSI is 70
+The default setting for Oversold Stoch RSI is 30
+
 <br>
 
 **_You can learn more from our video here:_**
