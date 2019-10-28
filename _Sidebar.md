@@ -11,8 +11,6 @@
 ## Common Questions
 [How do you use Bitmex?](https://www.gnomegarden.io/bitmex-setup/)
 <br>
-[What Strategies does the Bot use?](https://github.com/ScavengerBot/ScavengerBot/wiki/Strategies)
-<br>
 [How do I pay my Invoice?](https://github.com/ScavengerBot/ScavengerBot/wiki/How-do-I-pay-my-Invoice)
 <br>
 [Is my bot working?](https://github.com/ScavengerBot/ScavengerBot/wiki/Is-my-bot-working%3F)
