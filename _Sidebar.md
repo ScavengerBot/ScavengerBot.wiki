@@ -3,8 +3,6 @@
 <br>
 [BitMex API Creation](https://github.com/ScavengerBot/ScavengerBot/wiki/BitMex-API-Creation)
 <br>
-[Unable to Retrieve Position](https://github.com/ScavengerBot/ScavengerBot/wiki/Status:-Unable-to-Retrieve-Position)
-
 ## Strategies 
 [Market Making](https://github.com/ScavengerBot/ScavengerBot/wiki/Market-Making)
 
